@@ -1,4 +1,4 @@
-The BC Physical Address Geocoder is Copyright Province of British Columbia and makes use of the following software packages:
+The BC Physical Address Geocoder is copyright Province of British Columbia and makes use of the following software packages:
 
 Name | Description | Copyright Owner | License
 --- | --- | --- | ---
